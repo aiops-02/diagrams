@@ -1,0 +1,53 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="qEqKVh__cWqfqg2FRFS1">
+    <mxGraphModel dx="1857" dy="593" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="AAeZphArIOysDQlNCLUY-3" edge="1" parent="1" source="AAeZphArIOysDQlNCLUY-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="AAeZphArIOysDQlNCLUY-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AAeZphArIOysDQlNCLUY-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;color: rgb(187, 190, 191); background-color: rgb(18, 19, 20); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px; line-height: 19px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: rgb(255, 123, 114);&quot;&gt;FROM&lt;/span&gt; node:24.23.0-alpine3.24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="240" x="-80" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="AAeZphArIOysDQlNCLUY-2" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/azure/1/Docker.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="83" width="99" x="190" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="AAeZphArIOysDQlNCLUY-6" edge="1" parent="1" source="AAeZphArIOysDQlNCLUY-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="AAeZphArIOysDQlNCLUY-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AAeZphArIOysDQlNCLUY-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;color: rgb(187, 190, 191); background-color: rgb(18, 19, 20); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px; line-height: 19px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: rgb(255, 123, 114);&quot;&gt;WORKDIR&lt;/span&gt; /app&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="190" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="AAeZphArIOysDQlNCLUY-8" edge="1" parent="1" source="AAeZphArIOysDQlNCLUY-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AAeZphArIOysDQlNCLUY-5" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/icon-cache1/Unicons_Line_vol_3-2965/docker-1335.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="90" width="90" x="319" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="AAeZphArIOysDQlNCLUY-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;layer-2&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="300" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="AAeZphArIOysDQlNCLUY-9" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/azure/1/Docker.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="83" width="99" x="430" y="167" as="geometry" />
+        </mxCell>
+        <mxCell id="AAeZphArIOysDQlNCLUY-11" edge="1" parent="1" source="AAeZphArIOysDQlNCLUY-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="630" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AAeZphArIOysDQlNCLUY-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;color: rgb(187, 190, 191); background-color: rgb(18, 19, 20); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px; line-height: 19px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: rgb(255, 123, 114);&quot;&gt;COPY&lt;/span&gt; package.json ./&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="210" x="374.5" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="AAeZphArIOysDQlNCLUY-12" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/icon-cache1/Unicons_Line_vol_3-2965/docker-1335.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="90" width="90" x="590" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="AAeZphArIOysDQlNCLUY-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;layer-3&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="575" y="330" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
